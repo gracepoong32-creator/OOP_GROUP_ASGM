@@ -62,7 +62,7 @@ public class TestAirline {
 
         //Preset the boarding Gate today
         File file = new File("BoardingGate" + record + ".txt");
-        DateTimeFormatter dateFormat = DateTimeFormatter.ofPattern("dd-MM-yyyy"); //date format
+        DateTimeFormatter dateFormat = DateTimeFormatter.ofPattern("d-MM-yyyy"); //date format
         String todayDate = LocalDate.now().getDayOfMonth() + "-" + LocalDate.now().getMonthValue() + "-" + LocalDate.now().getYear(); //initialize today's date
         LocalDate initialDate = LocalDate.parse(todayDate, dateFormat); //change format and save
         try{
